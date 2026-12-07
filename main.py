@@ -18,4 +18,4 @@ def home():
 
 @app.route("/video_feed_url")
 def video_feed():
-
+    return Response(get_frame(), mimetype='multipart/x-mixed-replace; boundary=frame')
