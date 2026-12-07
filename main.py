@@ -22,5 +22,9 @@ def video_feed():
     return Response(get_frame(), mimetype='multipart/x-mixed-replace; boundary=frame')
 
 
-if __name__ == '__main__':
-    app.run(debug=True, use_reloader=False)
+# if __name__ == '__main__':
+    app.run(debug=True, use_reloader=False) # This particular line involves accessing the live webcam on your computer within your specific network,
+                                            # However to make other devices within your network have access to the live webcam app you use code below.
+
+if __name__ == "__main__":
+    app.run(debug=True, use_reloader=False, host="0.0.0.0", port=5001)
