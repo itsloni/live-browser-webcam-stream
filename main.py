@@ -15,3 +15,7 @@ app = Flask(__name__)
 @app.route('/')
 def home():
     return render_template("index.html")
+
+@app.route("/video_feed_url")
+def video_feed():
+
